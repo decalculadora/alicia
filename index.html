@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Primary Meta Tags -->
+    <title>Alicia Calculadora for Kids | Free Math Calculator</title>
+    <meta name="title" content="Alicia Calculadora for Kids | Free Math Calculator">
+    <meta name="description" content="Free online calculator for children. Designed by mathematician José Pol Lezcano. Simple, fast, and safe basic math operations for grades 1-5.">
+    <meta name="author" content="José Pol Lezcano">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://aliciamathcalculator.com/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aliciamathcalculator.com/">
+    <meta property="og:title" content="Alicia Calculadora for Kids | Free Math Calculator">
+    <meta property="og:description" content="Free online calculator for children. Designed by mathematician José Pol Lezcano. Simple, fast, and safe basic math operations for grades 1-5.">
+    <meta property="og:image" content="https://aliciamathcalculator.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://aliciamathcalculator.com/">
+    <meta property="twitter:title" content="Alicia Calculadora for Kids | Free Math Calculator">
+    <meta property="twitter:description" content="Free online calculator for children. Designed by mathematician José Pol Lezcano. Simple, fast, and safe basic math operations for grades 1-5.">
+    <meta property="twitter:image" content="https://aliciamathcalculator.com/og-image.png">
+    
+    <!-- hreflang -->
+    <link rel="alternate" hreflang="en" href="https://aliciamathcalculator.com/">
+    <link rel="alternate" hreflang="x-default" href="https://aliciamathcalculator.com/">
+    
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Alicia Calculadora for Kids: Free Online Math Calculator",
+        "description": "A child-friendly digital calculator designed for basic math operations. Fast, clear, and safe for primary school students.",
+        "image": "https://aliciamathcalculator.com/og-image.png",
+        "author": {
+            "@type": "Person",
+            "name": "José Pol Lezcano"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Alicia Math Calculator",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://aliciamathcalculator.com/logo.png"
+            }
+        },
+        "datePublished": "2025-02-01T08:00:00Z",
+        "dateModified": "2025-02-24T12:00:00Z",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://aliciamathcalculator.com/"
+        }
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-green: #10b981;
+            --primary-blue: #0ea5e9;
+            --accent-teal: #14b8a6;
+            --light-bg: #f0fdf4;
+            --white: #ffffff;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --border-light: #e5e7eb;
+            --shadow-soft: 0 4px 6px rgba(0, 0, 0, 0.07);
+            --shadow-md: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            color: var(--text-dark);
+            background: var(--white);
+            line-height: 1.6;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f0fdf4 0%, #ecf0ff 100%);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-blue) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 48px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Calculator Card */
+        .calculator-container {
+            max-width: 380px;
+            margin: 0 auto 48px;
+            background: var(--white);
+            border-radius: 20px;
+            padding: 28px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+        }
+        
+        .calculator-display {
+            background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            text-align: right;
+            border: 1px solid var(--border-light);
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        
+        #display {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            font-family: 'Monaco', 'Courier New', monospace;
+            letter-spacing: 1px;
+            word-break: break-all;
+            word-wrap: break-word;
+        }
+        
+        .calculator-buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+        
+        .btn {
+            padding: 20px;
+            font-size: 1.25rem;
+            font-weight: 600;
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            background: var(--white);
+            color: var(--text-dark);
+        }
+        
+        .btn:hover {
+            background: #f9fafb;
+            border-color: var(--primary-blue);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .btn:active {
+            transform: translateY(0);
+        }
+        
+        .btn-number {
+            background: #fafbfc;
+        }
+        
+        .btn-operator {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--accent-teal) 100%);
+            color: var(--white);
+            border: none;
+            font-weight: 700;
+        }
+        
+        .btn-operator:hover {
+            background: linear-gradient(135deg, #059669 0%, #0d9488 100%);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .btn-equals {
+            grid-column: span 2;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #06b6d4 100%);
+            color: var(--white);
+            border: none;
+            font-weight: 700;
+        }
+        
+        .btn-equals:hover {
+            background: linear-gradient(135deg, #0284c7 0%, #0891b2 100%);
+        }
+        
+        .btn-clear {
+            grid-column: span 2;
+            background: #fee2e2;
+            color: #dc2626;
+            border: 1px solid #fecaca;
+            font-weight: 700;
+        }
+        
+        .btn-clear:hover {
+            background: #fecaca;
+            color: #991b1b;
+        }
+        
+        /* Article Section */
+        .article {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        .article h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-top: 48px;
+            margin-bottom: 24px;
+            color: var(--text-dark);
+            border-left: 4px solid var(--primary-green);
+            padding-left: 16px;
+        }
+        
+        .article h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-top: 32px;
+            margin-bottom: 16px;
+            color: var(--text-dark);
+        }
+        
+        .article p {
+            margin-bottom: 16px;
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+        
+        .article ul {
+            list-style: none;
+            padding-left: 0;
+            margin: 20px 0;
+        }
+        
+        .article li {
+            padding-left: 28px;
+            margin-bottom: 12px;
+            position: relative;
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+        
+        .article li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--primary-green);
+            font-weight: 700;
+            font-size: 1.25rem;
+        }
+        
+        .article a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        
+        .article a:hover {
+            color: var(--primary-green);
+            text-decoration: underline;
+        }
+        
+        /* FAQ Section */
+        .faq-item {
+            background: var(--light-bg);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 16px;
+            border-left: 4px solid var(--primary-blue);
+        }
+        
+        .faq-item h4 {
+            color: var(--primary-green);
+            font-size: 1.125rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+        
+        .faq-item p {
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--light-bg);
+            border-top: 1px solid var(--border-light);
+            padding: 40px 20px;
+            text-align: center;
+            color: var(--text-light);
+            margin-top: 60px;
+        }
+        
+        footer p {
+            margin-bottom: 8px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            #display {
+                font-size: 2rem;
+            }
+            
+            .article h2 {
+                font-size: 1.5rem;
+            }
+            
+            .article h3 {
+                font-size: 1.25rem;
+            }
+            
+            .calculator-container {
+                max-width: 100%;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                padding: 40px 16px;
+            }
+            
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+            
+            .hero p {
+                font-size: 0.95rem;
+                margin-bottom: 32px;
+            }
+            
+            .calculator-display {
+                padding: 16px;
+                min-height: 70px;
+            }
+            
+            #display {
+                font-size: 1.75rem;
+            }
+            
+            .btn {
+                padding: 16px;
+                font-size: 1.1rem;
+            }
+            
+            .article {
+                padding: 40px 16px;
+            }
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-content {
+            animation: fadeIn 0.6s ease-out;
+        }
+        
+        .calculator-container {
+            animation: fadeIn 0.6s ease-out 0.2s both;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Alicia Calculadora</h1>
+            <p>Fast, simple, and safe math for kids. Built by mathematicians, loved by families.</p>
+            
+            <div class="calculator-container">
+                <div class="calculator-display">
+                    <div id="display">0</div>
+                </div>
+                <div class="calculator-buttons">
+                    <button class="btn btn-number" onclick="appendNumber('7')">7</button>
+                    <button class="btn btn-number" onclick="appendNumber('8')">8</button>
+                    <button class="btn btn-number" onclick="appendNumber('9')">9</button>
+                    <button class="btn btn-operator" onclick="setOperator('÷')">÷</button>
+                    
+                    <button class="btn btn-number" onclick="appendNumber('4')">4</button>
+                    <button class="btn btn-number" onclick="appendNumber('5')">5</button>
+                    <button class="btn btn-number" onclick="appendNumber('6')">6</button>
+                    <button class="btn btn-operator" onclick="setOperator('×')">×</button>
+                    
+                    <button class="btn btn-number" onclick="appendNumber('1')">1</button>
+                    <button class="btn btn-number" onclick="appendNumber('2')">2</button>
+                    <button class="btn btn-number" onclick="appendNumber('3')">3</button>
+                    <button class="btn btn-operator" onclick="setOperator('−')">−</button>
+                    
+                    <button class="btn btn-number" onclick="appendNumber('0')">0</button>
+                    <button class="btn btn-number" onclick="appendNumber('.')">.</button>
+                    <button class="btn btn-clear" onclick="clearDisplay()">C</button>
+                    <button class="btn btn-operator" onclick="setOperator('+')">+</button>
+                    
+                    <button class="btn btn-equals" onclick="calculate()">=</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Article Content -->
+    <article class="article">
+        <h2>What Is Alicia Calculadora for Kids?</h2>
+        <p>Alicia Calculadora is a digital calculator made for children who are learning math. It helps kids solve basic operations such as addition, subtraction, multiplication, and division. José Pol Lezcano designed it with young learners in mind. His goal was to make math tools simple and clear.</p>
+        
+        <p>The calculator shows large numbers on the screen. Therefore, children can read results without confusion. The layout uses basic symbols like +, −, ×, and ÷. It does not include advanced scientific functions. Because of that, kids stay focused on school-level math.</p>
+        
+        <p>The name Alicia comes from the creator's daughter. She loved numbers and enjoyed solving problems quickly. As a result, her father built a tool that matched how children think and learn.</p>
+        
+        <p>This calculator works online. So, children can use it on computers, tablets, and phones <a href="https://calculadoraalicia.es/" target="_blank">la calculadora de alicia</a>. It loads fast and responds instantly. That speed helps students practice more questions in less time.</p>
+        
+        <h2>Who Created Alicia Calculadora?</h2>
+        <p>José Pol Lezcano created Alicia Calculadora. He is a mathematician who focuses on teaching and applied mathematics. Since he worked closely with numbers, he understood how children struggle with basic calculations.</p>
+        
+        <p>He noticed that many calculators include too many buttons. For example, some show square roots, percentages, memory keys, and trigonometric symbols. However, most children in primary school do not need those functions. Therefore, he designed a simplified tool.</p>
+        
+        <p>He also tested the calculator with young students. As a result, the final design kept only necessary buttons. These include digits 0 to 9, clear key, equal key, and four basic operators.</p>
+        
+        <p>Because the design came from real teaching experience, it fits classroom needs. Teachers can use it during practice sessions. Parents can also use it at home for homework support.</p>
+        
+        <h2>What Math Functions Does It Include?</h2>
+        <p>Alicia Calculadora includes four main math operations:</p>
+        <ul>
+            <li>Addition such as 5 + 3</li>
+            <li>Subtraction such as 9 − 4</li>
+            <li>Multiplication such as 6 × 7</li>
+            <li>Division such as 12 ÷ 3</li>
+        </ul>
+        
+        <p>These operations cover primary school math. Therefore, children from grades 1 to 5 can use it safely.</p>
+        
+        <p>It also includes a clear button. That button resets the screen quickly. So, if a child makes a mistake, they can start again without delay.</p>
+        
+        <p>The calculator shows answers instantly after pressing the equal key. This fast response helps students check their work. As a result, they can correct errors immediately.</p>
+        
+        <h2>How Does Alicia Calculadora Help Children Learn Math?</h2>
+        <p>Alicia Calculadora helps children learn math by giving instant, clear answers to basic problems.</p>
+        
+        <p>First, it reduces calculation stress. Many children feel slow when solving numbers on paper. However, when they use a calculator to check answers, they gain confidence.</p>
+        
+        <p>Second, it supports practice. For example, a child can solve 20 addition problems and verify each one quickly. Therefore, they learn from mistakes right away.</p>
+        
+        <p>Third, it improves number recognition. Since the display shows large digits, kids see patterns in numbers. As a result, they understand place value better.</p>
+        
+        <p>The tool also saves time. Because it works online, students do not need to install software. They open it in a browser and begin solving problems.</p>
+        
+        <h2>Does It Replace Mental Math?</h2>
+        <p>No, it does not replace mental math. Instead, it supports learning.</p>
+        
+        <p>Teachers often use calculators after students try solving problems manually. For example, a student may calculate 8 × 6 on paper first. Then, they check the answer using the calculator.</p>
+        
+        <p>This method builds accuracy. Children first think, then confirm. Therefore, they learn both reasoning and verification.</p>
+        
+        <p>Mental math remains important. However, calculators help reduce repeated calculation errors. So, students focus more on understanding concepts rather than only arithmetic steps.</p>
+        
+        <h2>Is It Safe and Easy for Kids?</h2>
+        <p>Yes, Alicia Calculadora is safe and easy for children.</p>
+        
+        <p>It does not include ads inside the tool interface. Therefore, children stay focused. It also does not require account creation. So, no personal data is needed.</p>
+        
+        <p>The button layout is clean. Each key has clear spacing. As a result, kids do not press the wrong button easily.</p>
+        
+        <p>Because it works in a web browser, it does not install files on devices. That reduces security risks. Parents can allow children to use it during homework without technical worry.</p>
+        
+        <h2>Why Is Alicia Calculadora Different from Other Calculators?</h2>
+        <p>Alicia Calculadora is different because it focuses only on basic child-friendly math functions.</p>
+        
+        <p>Many digital calculators include advanced tools such as square root √, percentage %, memory keys M+, and scientific functions. However, primary school students do not need those features. Therefore, this calculator removes distractions.</p>
+        
+        <p>It also uses a clean visual layout. Numbers appear large and centered. As a result, children read answers quickly without squinting.</p>
+        
+        <p>Speed also matters. The calculator processes input instantly. So, there is no waiting time between pressing keys and seeing results.</p>
+        
+        <p>Another difference is its origin. It was inspired by a real child who loved math. Because of that, the design matches how children practice numbers daily.</p>
+        
+        <h2>How Does It Compare with Physical Calculators?</h2>
+        <p>Physical calculators require batteries. Alicia Calculadora works online. Therefore, no battery replacement is needed.</p>
+        
+        <p>Physical devices can break if dropped. However, a digital calculator inside a browser does not have physical damage risk.</p>
+        
+        <p>Both types perform addition, subtraction, multiplication, and division. Still, the online version works on multiple devices such as laptops, tablets, and smartphones.</p>
+        
+        <p>Because it runs on the web, updates can improve design over time. Physical calculators remain fixed after purchase.</p>
+        
+        <h2>Can Schools Use Alicia Calculadora?</h2>
+        <p>Yes, schools can use Alicia Calculadora in classrooms.</p>
+        
+        <p>Teachers can project it on a smart board. For example, during group exercises, students can suggest answers while the teacher enters numbers.</p>
+        
+        <p>It also supports quick math drills. A teacher can call out problems like 14 + 9 or 7 × 8. Then, the class checks answers together.</p>
+        
+        <p>Since it runs online, schools do not need special installation. Internet access is enough. Therefore, setup remains simple.</p>
+        
+        <h2>How Can Parents and Teachers Use It Effectively?</h2>
+        <p>Parents and teachers can use <a href="https://aaliciacalcul.bitbucket.io/" target="_blank">Alicia Calculadora</a> as a checking tool, not a shortcut.</p>
+        
+        <p>First, ask the child to solve the problem on paper. Next, enter the same numbers into the calculator. Then, compare both answers. If they match, the student gains confidence.</p>
+        
+        <p>Second, use it for timed practice. For example, set a 5 minute timer and give 15 problems. Afterward, check all answers quickly using the calculator.</p>
+        
+        <p>Third, use it to teach patterns. For instance, show how 3 × 4 equals 12 and 4 × 3 also equals 12. Therefore, children learn commutative property in simple form.</p>
+        
+        <p>You can also track improvement. Write down how many correct answers the child gets each day. Over 7 days, compare progress.</p>
+        
+        <h2>What Devices Support Alicia Calculadora?</h2>
+        <p>Alicia Calculadora works on:</p>
+        <ul>
+            <li>Desktop computers</li>
+            <li>Laptops</li>
+            <li>Tablets</li>
+            <li>Smartphones</li>
+        </ul>
+        
+        <p>It runs inside web browsers such as Chrome, Firefox, and Safari. Therefore, most devices support it.</p>
+        
+        <p>Since it does not require installation, storage space remains free. As long as the device connects to the internet, the calculator loads and functions.</p>
+        
+        <h2>What Age Group Is It Best For?</h2>
+        <p>Alicia Calculadora is best for children aged 6 to 11 years.</p>
+        
+        <p>Students in grades 1 to 5 usually learn basic arithmetic. Therefore, this tool matches their level.</p>
+        
+        <p>Older students who need advanced functions may require scientific calculators. However, for early math education, this calculator remains suitable.</p>
+        
+        <p>It also works for adults who want a simple tool without extra buttons.</p>
+        
+        <h2>FAQ Section</h2>
+        
+        <div class="faq-item">
+            <h4>What is Alicia Calculadora used for?</h4>
+            <p>Alicia Calculadora is used to solve basic math operations such as addition, subtraction, multiplication, and division. It supports children in primary school who need quick and clear calculation results. Teachers use it during math practice sessions, and parents use it to help children check homework. Because it provides instant answers, students can correct mistakes quickly. It does not include advanced features like square roots or percentages. Therefore, it keeps the focus on core arithmetic skills. The tool works online, so users can access it through web browsers without installing any software.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h4>Who created Alicia Calculadora?</h4>
+            <p>José Pol Lezcano created Alicia Calculadora. He is a mathematician who designed this calculator to support children learning math. The idea came from his daughter Alicia, who enjoyed solving numbers. Because he understood how students learn, he built a tool that removes unnecessary buttons and keeps only essential functions. His background in mathematics helped shape the simple structure. The design reflects classroom needs and practical teaching experience. As a result, the calculator focuses on clarity, speed, and ease of use for young learners.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h4>Is Alicia Calculadora free to use?</h4>
+            <p>Yes, Alicia Calculadora is free to use. Users do not need to pay subscription fees or create accounts. It works directly inside a web browser. Therefore, children can access it quickly during homework or class activities. Since it does not require installation, devices remain safe from extra downloads. This free access makes it suitable for schools and families. Students can practice as many problems as they want without restrictions. However, internet access is required because it runs online.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h4>Does Alicia Calculadora help improve math skills?</h4>
+            <p>Alicia Calculadora helps improve math accuracy and practice speed. It allows children to verify answers after solving problems manually. Because students can check results instantly, they understand mistakes faster. However, it should support learning, not replace mental math. Teachers and parents often ask children to solve problems first and then confirm answers with the calculator. This method builds confidence and reduces repeated calculation errors. Over time, consistent practice with checking improves understanding of numbers and arithmetic operations.</p>
+        </div>
+    </article>
+    
+    <footer>
+        <p>&copy; 2025 Alicia Calculadora. Designed for children, built with care.</p>
+        <p>Free online calculator for primary school mathematics.</p>
+    </footer>
+    
+    <script>
+        let display = document.getElementById('display');
+        let currentValue = '0';
+        let previousValue = '';
+        let operator = null;
+        let shouldResetDisplay = false;
+        
+        function updateDisplay() {
+            display.textContent = currentValue;
+        }
+        
+        function appendNumber(num) {
+            if (shouldResetDisplay) {
+                currentValue = num === '.' ? '0.' : num;
+                shouldResetDisplay = false;
+            } else {
+                if (num === '.') {
+                    if (currentValue.includes('.')) return;
+                    currentValue += num;
+                } else {
+                    currentValue = currentValue === '0' ? num : currentValue + num;
+                }
+            }
+            updateDisplay();
+        }
+        
+        function setOperator(op) {
+            if (operator !== null && !shouldResetDisplay) {
+                calculate();
+            }
+            previousValue = currentValue;
+            operator = op;
+            shouldResetDisplay = true;
+        }
+        
+        function calculate() {
+            if (operator === null || shouldResetDisplay) return;
+            
+            let result;
+            const prev = parseFloat(previousValue);
+            const current = parseFloat(currentValue);
+            
+            switch(operator) {
+                case '+':
+                    result = prev + current;
+                    break;
+                case '−':
+                    result = prev - current;
+                    break;
+                case '×':
+                    result = prev * current;
+                    break;
+                case '÷':
+                    result = current !== 0 ? prev / current : 0;
+                    break;
+                default:
+                    return;
+            }
+            
+            currentValue = result.toString();
+            operator = null;
+            shouldResetDisplay = true;
+            updateDisplay();
+        }
+        
+        function clearDisplay() {
+            currentValue = '0';
+            previousValue = '';
+            operator = null;
+            shouldResetDisplay = false;
+            updateDisplay();
+        }
+    </script>
+</body>
+</html>
+
